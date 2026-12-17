@@ -2,7 +2,7 @@
 Namaz vakitleri (81 il), kıble pusulası, Kur'an (Arapça, okunuş, meal), namaz rehberi ve dualar.
 
 ## Kurulum
-- https://github.com/gokayaslan/MIHRAP.git
+- https://gokayaslan.github.io/MIHRAP
 - iPhone: adresi Safari'de aç > Paylaş > Ana Ekrana Ekle.
 - Android APK: pwabuilder.com'a adresi yaz > Package for stores > Android. APK'yı GitHub Releases'e ekle.
 
