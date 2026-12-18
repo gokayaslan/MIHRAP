@@ -19,5 +19,11 @@ nav button.on{background:#ffffff1c;color:var(--gold)}nav svg{width:26px;height:2
 .row.k{background:#2a0f1a;border-color:#e07a6e66;color:#e89a8d}.row.k.now{border-color:#e07a6e;box-shadow:0 0 12px #e07a6e55}
 .sw{width:52px;height:30px;border-radius:15px;background:var(--gold);position:relative}.sw i{position:absolute;top:3px;right:3px;width:24px;height:24px;border-radius:50%;background:#fff}.sw.off{background:#3a4660}.sw.off i{right:auto;left:3px}
 .nv{width:44px;font-size:28px;text-align:center;padding:0;margin:0;background:none;border:0;color:var(--gold)}
-</style></head><body><header><h1>Mihrap</h1><div id="sub"></div></header><main id="m"></main><nav id="nav"></nav>
+header{position:relative}.hb{position:absolute;top:calc(env(safe-area-inset-top) + 12px);width:42px;height:42px;border-radius:50%;padding:0;margin:0;display:grid;place-items:center;border:1px solid var(--line);background:var(--card)}
+.hb svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.seg{display:flex;gap:8px;margin-bottom:10px}.seg button{flex:1;text-align:center;margin:0}.seg button.on{background:var(--gold);color:#06142b;font-weight:700}
+.ir{display:grid;grid-template-columns:1.6fr repeat(6,1fr);font-size:13px;padding:8px 6px;border-radius:10px;border:2px solid transparent;font-variant-numeric:tabular-nums}.ir:nth-child(odd){background:#ffffff0a}
+.ir.hd{color:var(--gold);font-weight:700;background:none}.ir.today{border-color:var(--gold);background:#e0b46e22;color:var(--gold);font-weight:700}
+.row.past{color:#7fb89a;opacity:.8}.row.next{border-color:#ffa94d;color:#ffa94d;background:#ffa94d14}
+</style></head><body><header><button class="hb" style="left:14px" onclick="page('İmsakiye',imsakiye)" aria-label="İmsakiye"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></button><h1>Mihrap</h1><div id="sub"></div><button class="hb" style="right:14px" onclick="page('Ayarlar',ayar)" aria-label="Ayarlar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></button></header><main id="m"></main><nav id="nav"></nav>
 <script src="data.js"></script><script src="app.js"></script></body></html>
