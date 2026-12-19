@@ -1,0 +1,1 @@
+window.PUSH={url:'',key:''};
