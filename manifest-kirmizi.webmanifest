@@ -1,0 +1,1 @@
+{"name": "Mihrap", "short_name": "Mihrap", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#8f1d1d", "theme_color": "#8f1d1d", "icons": [{"src": "icon-kirmizi-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-kirmizi-512.png", "sizes": "512x512", "type": "image/png"}]}
